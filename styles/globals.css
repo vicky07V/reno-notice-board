@@ -1,0 +1,88 @@
+* {
+   box-sizing: border-box;
+}
+
+body {
+   margin: 0;
+   font-family: Arial, sans-serif;
+   background: #f5f7fb;
+   color: #111827;
+}
+
+.container {
+   max-width: 1100px;
+   margin: 40px auto;
+   padding: 20px;
+}
+
+.header {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin-bottom: 25px;
+}
+
+.btn {
+   padding: 10px 14px;
+   border: none;
+   border-radius: 6px;
+   cursor: pointer;
+   background: #111827;
+   color: white;
+   text-decoration: none;
+}
+
+.btn-danger {
+   background: #dc2626;
+   margin-left: 10px;
+}
+
+.grid {
+   display: grid;
+   grid-template-columns: 1fr;
+   gap: 18px;
+}
+
+.card {
+   background: white;
+   padding: 20px;
+   border-radius: 12px;
+   border: 1px solid #e5e7eb;
+   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.badge {
+   background: #dc2626;
+   color: white;
+   padding: 5px 9px;
+   border-radius: 20px;
+   font-size: 13px;
+}
+
+.form {
+   background: white;
+   padding: 25px;
+   border-radius: 12px;
+   border: 1px solid #e5e7eb;
+}
+
+input,
+textarea,
+select {
+   width: 100%;
+   padding: 11px;
+   margin-top: 8px;
+   margin-bottom: 15px;
+   border: 1px solid #d1d5db;
+   border-radius: 6px;
+}
+
+textarea {
+   min-height: 120px;
+}
+
+@media (min-width: 768px) {
+   .grid {
+      grid-template-columns: repeat(2, 1fr);
+   }
+}
